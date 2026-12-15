@@ -1,0 +1,17 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules
+data
+.env
+.env.*
+wallets.txt
+wallets.test.txt
+*.db
+*.db-wal
+*.db-shm
+logs
+test
+scripts
+coverage
+*.log
+.git
+.github
